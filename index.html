@@ -16,5 +16,12 @@
   <body data-state="title" class="bg-[#181411] text-[#f5efe6] overflow-hidden select-none">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    >script<
+             if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('/sw.js');
+  });
+}
+      
   </body>
 </html>
