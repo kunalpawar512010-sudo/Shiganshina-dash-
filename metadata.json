@@ -1,0 +1,6 @@
+{
+  "name": "Shiganshina Dash — 3D Endless Runner",
+  "description": "Race down the walled district streets as Eren or Mikasa, dodging obstacles and Titans with ODM Gear flight and Titan Shifting powerups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
