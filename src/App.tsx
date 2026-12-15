@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { AchievementsModal } from './components/AchievementsModal';
 import { GameHud } from './components/GameHud';
+import { OfflineIndicator } from './components/PWAInstallButton';
 import { StatusModal } from './components/StatusModal';
 import { TitleScreen } from './components/TitleScreen';
 import { createDefaultProgress, loadProgress } from './game/progression';
@@ -154,6 +155,8 @@ export default function App() {
           onTitle={handleReturnToTitle}
         />
       )}
+
+      <OfflineIndicator />
     </main>
   );
 }

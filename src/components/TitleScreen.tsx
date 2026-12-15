@@ -3,6 +3,7 @@ import { Award, Lock } from 'lucide-react';
 import { CHARACTER_ORDER, CHARACTERS } from '../game/characters';
 import { ACHIEVEMENTS } from '../game/progression';
 import { CharacterId, PersistentProgress } from '../game/types';
+import { PWAInstallButton } from './PWAInstallButton';
 import { CoinIcon, WingedCrestLogo } from './ScoutIcons';
 
 interface TitleScreenProps {
@@ -145,6 +146,8 @@ export const TitleScreen: React.FC<TitleScreenProps> = ({
               {progress.unlockedAchievements.length}/{ACHIEVEMENTS.length}
             </span>
           </button>
+
+          <PWAInstallButton />
 
           {progress.bestScore > 0 && (
             <div className="px-3 py-1.5 rounded bg-[#18130f]/92 border border-[#5a4734]">
